@@ -390057,7 +390057,8 @@
     "inc": "28.47",
     "apogee": "488",
     "perigee": "485",
-    "active": "Y"
+    "active": "Y",
+    "modelUrl": "hubble.usdz"
   },
   {
     "id": 22920,
@@ -505587,7 +505588,8 @@
     "inc": "51.63",
     "apogee": "418",
     "perigee": "412",
-    "active": "Y"
+    "active": "Y",
+    "modelUrl": "iss.usdz"
   },
   {
     "id": 28409,

@@ -2,6 +2,7 @@ const express = require("express");
 const cors = require("cors");
 const fs = require("fs");
 
+const path = require('path');
 const app = express();
 const PORT = 3000;
 
@@ -28,6 +29,30 @@ app.get("/satelliteInfo/:id", (req, res) => {
         res.status(404).json({ error: "Satélite no encontrado" });
     }
 });
+
+// Endpoint para descargar modelo 3D
+
+const modelsDir = path.join('./models');
+
+app.get('/satelliteInfo/model/:fileName', (req, res) => {
+  const fileName = req.params.fileName;
+
+  // Evitar ataques de path traversal (../)
+  if (!fileName.endsWith('.usdz') || fileName.includes('..') || fileName.includes('/')) {
+    return res.status(400).send('Invalid file name');
+  }
+
+  const filePath = path.join(modelsDir, fileName);
+
+  if (!fs.existsSync(filePath)) return res.status(404).send('Model file not found');
+
+  // Servir el archivo con el mismo nombre
+  res.setHeader('Content-Type', 'model/vnd.usdz+zip');
+  res.setHeader('Content-Disposition', `attachment; filename=${fileName}`);
+  fs.createReadStream(filePath).pipe(res);
+});
+
+
 app.listen(PORT, () => {
     console.log(`Server running on http://localhost:${PORT}`);
 });
