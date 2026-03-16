@@ -27,7 +27,8 @@
     "inc": "65.00",
     "apogee": "1080",
     "perigee": "64",
-    "active": "Y"
+    "active": "Y",
+    "modelUrl": "sputnik_1.usdz"
   },
   {
     "id": 3,
@@ -370782,7 +370783,8 @@
     "inc": "12.81",
     "apogee": "35944",
     "perigee": "35632",
-    "active": "Y"
+    "active": "Y",
+    "modelUrl": "tdrs_3.usdz"
   },
   {
     "id": 19549,
@@ -578309,7 +578311,8 @@
     "inc": "97.99",
     "apogee": "692",
     "perigee": "689",
-    "active": "Y"
+    "active": "Y",
+    "modelUrl": "terra.usdz"
   },
   {
     "id": 25995,
@@ -598889,7 +598892,8 @@
     "inc": "98.34",
     "apogee": "763",
     "perigee": "761",
-    "active": "Y"
+    "active": "Y",
+    "modelUrl": "envisat.usdz"
   },
   {
     "id": 27387,
@@ -782414,7 +782418,8 @@
     "inc": null,
     "apogee": null,
     "perigee": null,
-    "active": "Y"
+    "active": "Y",
+    "modelUrl": "jwst.usdz"
   },
   {
     "id": 50464,
